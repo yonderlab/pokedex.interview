@@ -13,7 +13,7 @@ Build a small Pokedex application that implements 1–2 features from the list b
 Use the **PokeAPI** as your data source:
 
 - **Base endpoint:** `https://pokeapi.co/api/v2/pokemon`
-- **Full API documentation:** [https://pokeapi.co/docs/v2](https://pokeapi.co/docs/v2)
+- **Full API documentation:** [https://pokeapi.co/v2/](https://pokeapi.co/v2/)
 
 Browse the docs to find the relevant endpoints for the feature(s) you choose. The API is free, public, and requires no authentication. Note that it is rate-limited, so consider how your backend handles that.
 

@@ -53,14 +53,14 @@ Users can browse Pokemon and mark them as "caught" or "favorite." The backend pe
 
 ## What We're Looking For
 
-### Backend (primary focus)
+### Backend
 
 - **API design:** Clean, well-structured endpoints. RESTful or GraphQL  - your call, but be ready to explain why.
 - **Data modeling:** How you represent and transform the data from PokeAPI into something your frontend consumes.
 - **Architecture decisions:** Separation of concerns, error handling, and how you'd think about caching, rate limiting, or scaling if this were a real product.
 - **Code quality:** Readable, well-organized code. Tests are a plus but not required given the time constraint.
 
-### Frontend (required, but secondary focus)
+### Frontend
 
 We need a working frontend to see the feature in action, but we're not grading you on pixel-perfect UI. A clean, functional interface is enough. If frontend isn't your strength, that's completely fine  - as long as you can describe the **product thinking** behind what you built and why the user experience works the way it does.
 
